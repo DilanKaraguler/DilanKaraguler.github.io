@@ -62,6 +62,23 @@ In the anonymous end-of-semester survey (24 responses), 23 of 24 students agreed
   <p class="sq-cite">— End-of-semester survey. In response to “What is one thing about how this class was taught that you would keep?”</p>
 </div>
 
+## MTH 299 Transitions, Fall 2025
+
+<div class="student-quote">
+  <p class="sq-text">“The recitations were very supportive, both TAs were passionate about helping students learn.”</p>
+  <p class="sq-cite">— End-of-semester SPLS</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Recitations helped my understanding a lot by getting to work out problems with other students and having the TAs explain thoroughly.”</p>
+  <p class="sq-cite">— End-of-semester SPLS</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“I knew exactly where to go when I needed help for items outside of class, and felt like there was a small community of people who often went together to the help room to get things like homework and studying done. Through this, I felt like I built a good bond with the instructors as well as the T.A.'s which helped my morale within this class.”</p>
+  <p class="sq-cite">— End-of-semester SPLS</p>
+</div>
+
 ## MTH 133 Calculus II, Fall 2024
 
 <div class="student-quote">
@@ -107,21 +124,4 @@ In the anonymous end-of-semester survey (24 responses), 23 of 24 students agreed
 <div class="student-quote">
   <p class="sq-text">“She seems to understand the material thoroughly and she was able to put it in words that were easy to understand.”</p>
   <p class="sq-cite">— Mid-semester recitation survey</p>
-</div>
-
-## MTH 299 Transitions, Fall 2025
-
-<div class="student-quote">
-  <p class="sq-text">“The recitations were very supportive, both TAs were passionate about helping students learn.”</p>
-  <p class="sq-cite">— End-of-semester SPLS</p>
-</div>
-
-<div class="student-quote">
-  <p class="sq-text">“Recitations helped my understanding a lot by getting to work out problems with other students and having the TAs explain thoroughly.”</p>
-  <p class="sq-cite">— End-of-semester SPLS</p>
-</div>
-
-<div class="student-quote">
-  <p class="sq-text">“I knew exactly where to go when I needed help for items outside of class, and felt like there was a small community of people who often went together to the help room to get things like homework and studying done. Through this, I felt like I built a good bond with the instructors as well as the T.A.'s which helped my morale within this class.”</p>
-  <p class="sq-cite">— End-of-semester SPLS</p>
 </div>

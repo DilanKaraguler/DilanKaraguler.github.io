@@ -49,7 +49,7 @@ I begin every class with a single page that recaps the previous lecture and moti
 
 <div class="student-quote">
   <p class="sq-text">“Going through full examples in class and recapping the previous one.”</p>
-  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026</p>
+  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026. In response to “What is one thing about how this class was taught that you would keep?”</p>
 </div>
 
 ## Class as dialogue
