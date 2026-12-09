@@ -25,8 +25,8 @@ Learning mathematics is not comfortable, and I want my students to see that we a
 </div>
 
 <div class="student-quote">
-  <p class="sq-text">“[I liked the] engagement, like letting [people] process a problem on their own before handing the answer.”</p>
-  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026</p>
+  <p class="sq-text">“Engagement, like letting [people] process a problem on their own before handing the answer.”</p>
+  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026. In response to “What is one thing about how this class was taught that you would keep?”</p>
 </div>
 
 ## Starting with purpose
