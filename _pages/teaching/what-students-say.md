@@ -13,6 +13,55 @@ nav: false
   .student-quote .sq-cite { font-size: 0.85rem; color: var(--global-theme-color); margin: 0; }
 </style>
 
+## MTH 314 Matrix Algebra, Fall 2026 (instructor)
+
+In the anonymous end-of-semester survey (24 responses), 23 of 24 students agreed that I engaged in conversation with students and responded to their ideas and questions, 22 of 24 agreed that opening each topic with “Why?” and an application helped them see its purpose, and 21 of 24 agreed that the recap at the start of each class helped them connect the new lecture to the previous one.
+
+<div class="student-quote">
+  <p class="sq-text">“Karaguler knew everything off the top of her head, and even if a student gave an incorrect answer she would use it to guide them towards the correct answer. It felt very openly communicative and supportive.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Engagement, like letting [people] process a problem on their own before handing the answer.”</p>
+  <p class="sq-cite">— End-of-semester survey. In response to “What is one thing about how this class was taught that you would keep?”</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“It was great. It got ideas flowing and helped me understand why certain approaches worked over others.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Everyone could ask questions during the in class discussions and there were many times we re-did a problem or section if it was confusing to someone.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“During classes I tried to predict the next step to solving the correct answer to test my understanding and if I went wrong I would be corrected.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“I had a few questions regarding my first exam that I thought were marked incorrectly. After conversing with the instructor I learned why I was wrong.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“It was very nice, if I had a question I’d ask and if the professor was looking for an answer I wouldn’t get cold called on.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“I would keep the Python applications within the scope of each class, I felt that it made the actual math more relatable to real world problems.”</p>
+  <p class="sq-cite">— End-of-semester survey</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Going through full examples in class and recapping the previous one.”</p>
+  <p class="sq-cite">— End-of-semester survey. In response to “What is one thing about how this class was taught that you would keep?”</p>
+</div>
+
 ## MTH 133 Calculus II, Fall 2024
 
 <div class="student-quote">

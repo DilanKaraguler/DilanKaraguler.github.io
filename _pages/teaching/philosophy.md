@@ -24,9 +24,19 @@ Learning mathematics is not comfortable, and I want my students to see that we a
   <p class="sq-cite">— MTH 133 Calculus II, Fall 2024</p>
 </div>
 
+<div class="student-quote">
+  <p class="sq-text">“[I liked the] engagement, like letting [people] process a problem on their own before handing the answer.”</p>
+  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026</p>
+</div>
+
 ## Starting with purpose
 
 Abstract material often raises a silent “so what?” question, and students who cannot answer it tend to disengage. For that reason, my second practice is to open each class, and each new topic, by explaining why we are learning it, what exactly we are learning, and how it is used in real life or in their future studies. I start the semester by applying the same idea to the course itself. I tell students why I chose to teach it, and I ask them why they chose to take it. In Transitions to Proofs, I explained that I love teaching reasoning because it is a philosophy in itself and a chance to see everyone's perspective. Some students answer that the course is required, which is completely fine; my aim is to give them a question they can keep asking themselves: why am I doing what I am doing? I adapt the question to where students are in their studies. I ask first-year students which major they hope to pursue and why, and I ask students later in their degree how the course fits their career path. Answering the question of purpose first gives students a reason to stay with the abstraction that follows. In Matrix Algebra, before introducing matrices and systems of linear equations, I show how they are used in data science and other fields, and I see nodding faces and noticeably sharper attention. The same approach shapes the recitation materials I have written for Calculus I and Differential Equations: a rate-of-change problem based on an ancient engineering device that used the rotation of a wheel to predict dry and flood seasons, and spring equations presented through car suspension systems. I have observed that engineering students in particular connect more deeply with the material when they can see where it leads.
+
+<div class="student-quote">
+  <p class="sq-text">“I would keep the Python applications within the scope of each class, I felt that it made the actual math more relatable to real world problems.”</p>
+  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026</p>
+</div>
 
 ## Recap and motivation pages
 
@@ -37,6 +47,11 @@ I begin every class with a single page that recaps the previous lecture and moti
   <p class="sq-cite">— MTH 133 Calculus II, Fall 2024</p>
 </div>
 
+<div class="student-quote">
+  <p class="sq-text">“Going through full examples in class and recapping the previous one.”</p>
+  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026</p>
+</div>
+
 ## Class as dialogue
 
 Dialogue is at the heart of my fourth practice. Since the ancient Greeks, conversation has been the place where knowledge is questioned, tested, and transformed, and I want my classroom to work the same way. I view teaching as two-way communication built on the instructor's guidance and the students' feedback, whether that feedback comes as answers to my questions or as the questions they ask in return. At its best, a dialogue lets students' questions point the way forward. When I introduced determinants in Matrix Algebra, I began with the cofactor expansion along the first row. After we finished the first example, a student asked why the first row was so special. I was delighted, because that exact question was written on my next slide. Watching students open the next part of the lecture themselves is one of my favorite moments in teaching, and I recognize it from my own analysis course, where our instructor guided us so that the motivation for each new problem seemed to come from us. A dialogue like this can only happen in a safe space, because students will not risk speaking up, or walking to the board, in a room where errors are treated as failures. Learning can feel like stepping into a dark cave: uncertain, sometimes uncomfortable, but full of discovery. I can describe the shape of the walls and the direction of the passageways, but the student is the one who brings the light, and they will only do so if they know stumbling is expected. To build that space, I show students that mistakes are not something to fear. When I make a mistake on the board, I do not get frustrated; I correct it openly, often with the class's help. I also tell students about the mistakes I made when I first learned the topic myself. This safe space is what makes the first practice possible: the growth from three or four volunteers to at least twelve students at the board in Matrix Algebra happened because students saw that a wrong answer led to discussion, not embarrassment. When students feel free to be wrong and ask the question before I do, they are no longer following the mathematics; they are building it.
@@ -44,6 +59,11 @@ Dialogue is at the heart of my fourth practice. Since the ancient Greeks, conver
 <div class="student-quote">
   <p class="sq-text">“Having students answer was helpful. Some had similar challenges as me and the TA explained these errors.”</p>
   <p class="sq-cite">— MTH 133 Calculus II, Fall 2024</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Karaguler knew everything off the top of her head, and even if a student gave an incorrect answer she would use it to guide them towards the correct answer. It felt very openly communicative and supportive.”</p>
+  <p class="sq-cite">— MTH 314 Matrix Algebra, Fall 2026</p>
 </div>
 
 ## Mentoring
