@@ -64,6 +64,8 @@ In the anonymous end-of-semester survey (24 responses), 23 of 24 students agreed
 
 ## MTH 299 Transitions, Fall 2025
 
+In my anonymous mid-semester recitation feedback form (18 responses), 17 of 18 students found the recitations very or somewhat helpful, and every student who answered said their questions were welcomed and answered clearly always (12) or most of the time (5).
+
 <div class="student-quote">
   <p class="sq-text">“The recitations were very supportive, both TAs were passionate about helping students learn.”</p>
   <p class="sq-cite">— End-of-semester SPLS</p>
@@ -77,6 +79,40 @@ In the anonymous end-of-semester survey (24 responses), 23 of 24 students agreed
 <div class="student-quote">
   <p class="sq-text">“I knew exactly where to go when I needed help for items outside of class, and felt like there was a small community of people who often went together to the help room to get things like homework and studying done. Through this, I felt like I built a good bond with the instructors as well as the T.A.'s which helped my morale within this class.”</p>
   <p class="sq-cite">— End-of-semester SPLS</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Group work during recitation was very useful.”</p>
+  <p class="sq-cite">— End-of-semester SPLS. In response to “How did this course support your learning?”</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“The recitation worksheets were very helpful”</p>
+  <p class="sq-cite">— End-of-semester SPLS. In response to “How did this course support your learning?”</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“Nothing, the instructors are supportive”</p>
+  <p class="sq-cite">— Mid-semester recitation feedback form. In response to “What could help you feel more comfortable participating?”</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“When they go group by group it’s very helpful.”</p>
+  <p class="sq-cite">— Mid-semester recitation feedback form. In response to “How could the instructor make it easier to ask questions or contribute?”</p>
+</div>
+
+## MTH 314 Matrix Algebra, Spring 2025 (graduate assistant)
+
+In the official end-of-semester SPLS (22 responses), 19 of 22 students agreed that I created an atmosphere that supported their learning (mean 4.45 out of 5), and 20 of 22 agreed that I treated them with respect (mean 4.68 out of 5).
+
+<div class="student-quote">
+  <p class="sq-text">“We got back our quizzes and were able to ask the professor and GA/TAs about them. I really liked how class was structured: lecture for the first 2/3 and then work time and questions. It felt really easy to be able to ask for help, which improved my understanding of the course a lot. The course felt really personal, and all of the people teaching were great!”</p>
+  <p class="sq-cite">— End-of-semester SPLS. In response to “How did this course support your learning?”</p>
+</div>
+
+<div class="student-quote">
+  <p class="sq-text">“I thought the professor and TA were both really great and helpful, and they were able to answer my questions when I had them. I appreciate all of the help room options.”</p>
+  <p class="sq-cite">— End-of-semester SPLS. In response to “How did this course support your learning?”</p>
 </div>
 
 ## MTH 133 Calculus II, Fall 2024
